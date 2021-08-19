@@ -42,23 +42,23 @@ Note that when using the redirect function the GTM or UA tag will not be fired a
 ## Google Crawlers
 When the landing page is activated the header that accompanies the page is the one you set in ‘Header Information’. You can select these headers with the accompanying message for the Google Crawler or the visitors’ browser.
 
-503 – Service Unavailable
-404 – Not Found
-307 – Temporary Redirect
-301 – Moved Permanently
-200 – OK
+* 503 – Service Unavailable
+* 404 – Not Found
+* 307 – Temporary Redirect
+* 301 – Moved Permanently
+* 200 – OK
 More on HTTP codes, what they mean and the consequences can be found on this Wikipedia page.
 
 ## Appearance
 There are two ways of changing the appearance of Super Simple Site Offline. Although the standard-setting makes it look a bit like the wp-admin it also has a dark mode and some other fruity themes. These are the settings that you can use to change things around.
 
-Select theme: pick a theme that you’d like to use. This will change the appearance of the landing page in an instant.
+**Select theme:** pick a theme that you’d like to use. This will change the appearance of the landing page in an instant.
 
-Logo: add your logo to the design. This will display your logo or image in the centered box. A PNG works best. Especially if the size is around 200x200px. Size matters on page loading.
+**Logo:** add your logo to the design. This will display your logo or image in the centered box. A PNG works best. Especially if the size is around 200x200px. Size matters on page loading.
 
-Background image: is the setting you want to use if you think the background is too bland. Upload a photo or image that will span the entire background of the landing page. This way you have the ability to theme it rather quickly.
+**Background image:** is the setting you want to use if you think the background is too bland. Upload a photo or image that will span the entire background of the landing page. This way you have the ability to theme it rather quickly.
 
-Custom CSS: if you don’t like the landing page at all then there is the ability to override the existing CSS. Super simple!
+**Custom CSS:** if you don’t like the landing page at all then there is the ability to override the existing CSS. Super simple!
 
 ## Troubleshooting and questions
 If you encounter problems with my plugin try to deactivate all other plugins and test if this does anything. If Super Simple Site Offline does work at that point then one by one activate the other plugins to find out which one is causing the problem. And don’t hesitate to let me know via the WordPress Support page.
