@@ -26,6 +26,12 @@ The way to set this up is to simply check the box ‘Enable Redirect’ and fill
 ## Landing page
 Google Analytics or Tag manager information only work on the message page and will not be fired on a redirect.
 
+## Exclude pages from being hidden
+If you edit a post or a page a new feature appeared. The "Make page visible" checkbox. If you check this box the page will be exempt from the hidden pages list. This is nice for WooCommerce account pages so people can login or if you need to have a policy/disclaimer page online.
+
+## Make the website visible for selected IP addresses
+If you want to show a work in progress to your client or keep a site for in-house use only you can exempt IP addresses. This makes the website visible when visiting via that network or address.
+
 ## Visitor statistics
 If you already have a Google Analytics or Google TagManager account set up, congratulations. Just paste the UA or GTM code in the field ‘Google Analytics or Google TagManager’ and hit save. This will add the GTM or UA code to the landing page. If not, sign up for a free Google Analytics account here. http://analytics.google.com/
 
